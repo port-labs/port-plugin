@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write",
+      "Edit",
+      "Bash"
+    ],
+    "deny": []
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/bin/port-skills-hook",
+            "timeout": 120,
+            "statusMessage": "Fetching available skills from Port..."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": ".cursor/bin/port-skills-hook"
+      }
+    ]
+  }
+}
